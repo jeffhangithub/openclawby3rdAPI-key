@@ -1,0 +1,25 @@
+#在openclaw中配置第三方的API-key
+
+{
+  "models": {
+    "providers": {
+      "coolyeah": {
+        "baseUrl": "https://open.coolyeah.net/v1",
+        "apiKey": "sk-你的CoolYeah密钥",
+        "api": "openai-completions",
+        "models": [
+          {
+            "id": "claude-sonnet-4-5",
+            "name": "Claude Sonnet 4.5",
+            "reasoning": false,
+            "input": [ "text", "image" ],
+            "cost": { "input": 1.2, "output": 6.0 },
+            "contextWindow": 200000,
+            "maxTokens": 8192
+          }
+        ]
+      }
+    }
+  },
+  // ... 其他 agents, gateway 等配置保持不变 ...
+}
